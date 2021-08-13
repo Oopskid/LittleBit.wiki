@@ -14,3 +14,12 @@ Since the compiler does not understand the *exact* format of the code you provid
   * polymorphism
   * absolute aliases (e.g. `unsigned int = size_t`)
   * where a *direct* conversion between types is guaranteed (e.g. `char[sizeof(int)] = int`)
+## Function Declaration
+* Functions must be declared to the compiler before referenced
+* Functions cannot have a like-for-like counterpart. Counterparts are when all of the following is true:-
+  * Function names are identical
+  * There are the same number of parameters
+  * Parameter types are fundamentally the same
+  * Parameters follow the same logical order
+* While the same function can technically have multiple unique declarations, it is strongly advised against. In any case, the programmer is responsible for ensuring the function is capable of what was declared
+* Functions cannot contain more parameters than the parameter limit
