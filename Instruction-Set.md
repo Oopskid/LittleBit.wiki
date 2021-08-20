@@ -31,6 +31,12 @@
 [10] `LFUNC(large id, large[] params)`
 > Calls the registered function at `id` with the SM parameters referenced by IDs `params`. The amount listed in `params` *must* match the expected number of parameters as registered with the function
 
+[11] `CNE(small flagId, small valueId)`
+> Sets the SM value (of the address) at `flagId` to indicate if the SM value at `valueId` is -ve under twos complement
+
+[12] `CPO(small flagId, small valueId)`
+> Sets the SM value (of the address) at `flagId` to indicate if the SM value at `valueId` is +ve under twos complement
+
 ### Possible instructions to implement
 
 [?] `ADD(small idFirst, small idSecond)`
